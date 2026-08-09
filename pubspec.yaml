@@ -1,0 +1,19 @@
+name: kill_lazy
+description: A minimal Flutter prototype for a focus/blocker app with Android native hooks.
+publish_to: "none"
+version: 0.1.0
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # RevenueCat Flutter SDK (example). Add the latest version in real project.
+  purchases_flutter: ^10.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

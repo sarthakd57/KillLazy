@@ -1,0 +1,187 @@
+# =============================================================================
+# MAXIMUM SAFETY .GITIGNORE FOR FLUTTER & NATIVE TARGETS (Android, iOS, Desktop, Web)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1. CRITICAL SECURITY & SECRETS (Never commit keys, credentials, or secrets)
+# -----------------------------------------------------------------------------
+# Environment & Secret variables
+.env
+.env.*
+*.env
+!.env.example
+*.private.*
+secrets.json
+secrets.yaml
+secrets.properties
+secure.properties
+
+# Android signing keys, keystores & properties
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Apple / iOS signing, certificates, profiles & auth keys
+*.p12
+*.pfx
+*.pem
+*.cer
+*.crt
+*.der
+*.key
+*.p8
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
+
+# Cloud / Service accounts & Firebase / Google credentials
+# (Uncomment / verify if you keep public configs, but ignored by default for max safety)
+google-services.json
+GoogleService-Info.plist
+*-credentials.json
+service-account*.json
+client_secret*.json
+auth_keys.json
+
+# In-App Purchase & RevenueCat sensitive keys / dumps
+revenuecat_keys.json
+purchases_credentials.json
+
+# -----------------------------------------------------------------------------
+# 2. FLUTTER / DART ENGINE & BUILD OUTPUTS
+# -----------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+/build/
+**/build/
+coverage/
+/coverage/
+**/doc/api/
+.build/
+.buildlog/
+migrate_working_dir/
+
+# Symbolication & Obfuscation files (contain source code mappings / symbols)
+app.*.symbols
+app.*.map.json
+*.symbols
+*.map
+
+# -----------------------------------------------------------------------------
+# 3. ANDROID NATIVE ARTIFACTS & CACHES
+# -----------------------------------------------------------------------------
+android/.gradle/
+**/android/.gradle/
+android/captures/
+**/android/captures/
+android/.cxx/
+**/android/.cxx/
+android/app/debug/
+android/app/profile/
+android/app/release/
+**/android/local.properties
+**/android/GeneratedPluginRegistrant.java
+
+# -----------------------------------------------------------------------------
+# 4. IOS & MACOS ARTIFACTS
+# -----------------------------------------------------------------------------
+# Xcode user-specific data
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+DerivedData/
+**/DerivedData/
+
+# Flutter iOS / macOS Generated Artifacts
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/.symlinks/
+**/ios/Pods/
+
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.*
+**/macos/Pods/
+
+# -----------------------------------------------------------------------------
+# 5. LINUX & WINDOWS DESKTOP ARTIFACTS
+# -----------------------------------------------------------------------------
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# -----------------------------------------------------------------------------
+# 6. IDEs, EDITORS & WORKSPACES
+# -----------------------------------------------------------------------------
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# Other Editors (Sublime, Atom, Eclipse, Vim, Emacs)
+*.sublime-project
+*.sublime-workspace
+.atom/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*.swn
+*~
+*.bak
+*.orig
+.history
+
+# -----------------------------------------------------------------------------
+# 7. OPERATING SYSTEM ARTIFACTS
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.fuse_hidden*
+.nfs*
+
+# -----------------------------------------------------------------------------
+# 8. LOGS, DUMPS & TEMPORARY FILES
+# -----------------------------------------------------------------------------
+*.log
+*.tmp
+*.hprof
+*.stackdump
+*.crash
+core.*
